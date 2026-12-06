@@ -1,0 +1,18 @@
+{
+  "name": "AP Bus Live — Andhra Pradesh",
+  "short_name": "AP Bus Live",
+  "description": "Statewide APSRTC bus routes, stops, timetables, and live positions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#0b5ed7",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
